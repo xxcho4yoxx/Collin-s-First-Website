@@ -1,0 +1,26 @@
+p { font-size: 1.2em; }
+
+td {
+  border: 5px solid black;
+  width: 100px;
+  height: 100px;
+  font-size: 3em;
+  text-align: center;
+  cursor: pointer;
+}
+
+#turn {
+  font-weight: bold;
+  text-align: center;
+  font-size: 16pt;
+  color: white;
+  background-color: #7703c5;
+  width: 320px;
+  margin: 0 auto 10px auto;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+a { color: blue; }
+body { background-color: #f2f2f2; }
+h1 { font-size: 2em; }
